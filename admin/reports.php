@@ -55,7 +55,7 @@ $total_fine = $fine['total'] ?? 0;
     <div class="header">
 
         <div>
-            <h1>Library Management System</h1>
+            <h1>Library Reports</h1>
             <p>Complete Library Reports</p>
         </div>
 

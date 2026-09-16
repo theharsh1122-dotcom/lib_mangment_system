@@ -122,35 +122,6 @@ body {
     font-size: 26px;
 }
 
-.content {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 20px;
-    margin-top: 25px;
-}
-
-.welcome-box,
-.quick-box {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
-}
-
-.welcome-box p {
-    color: #777;
-    margin: 15px 0 25px;
-    line-height: 1.6;
-}
-
-.welcome-box button {
-    border: none;
-    padding: 12px 22px;
-    border-radius: 8px;
-    background: #6c5ce7;
-    color: white;
-    cursor: pointer;
-}
 
 .quick-box a {
     display: block;

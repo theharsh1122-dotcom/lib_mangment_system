@@ -183,7 +183,7 @@ $total_returned = mysqli_fetch_assoc($returned)['total'];
             </a>
 
             <a href="student.php">
-                👨‍🎓 Add Student
+                👨‍🎓 Students List
             </a>
 
             <a href="issued_book.php">

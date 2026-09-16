@@ -253,20 +253,7 @@ while ($row = mysqli_fetch_assoc($returned_chart)) {
 
     </div>
 
-</div>
-
-    <div class="content">
-
-        <div class="welcome-box">
-            <h2>Library Management System</h2>
-
-            <p>
-                Manage books, students, librarians and library activities
-                from one place.
-            </p>
-        </div>
-
-    </div>
+  </div>
 
 </div>
 

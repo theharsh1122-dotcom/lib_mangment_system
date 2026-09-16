@@ -117,7 +117,7 @@ $books = mysqli_query($conn, "SELECT * FROM books ORDER BY id DESC");
     <div class="topbar">
 
         <div>
-            <h1>Manage Books</h1>
+            <h1>Manage Books 📚</h1>
 
             <p>
                 Add, manage and organize library books

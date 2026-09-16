@@ -116,6 +116,8 @@ if (isset($_POST['login'])) {
 
 </div>
 
+    <a href="../index.php" class="back-btn">← Back</a>
+
 </body>
 
 </html>
