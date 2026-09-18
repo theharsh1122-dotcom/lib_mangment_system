@@ -37,8 +37,7 @@ $result = mysqli_query($conn, $query);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Books</title>
-
-    <link rel="stylesheet" href="../assets/css/student_books.css">
+    <link rel="stylesheet" href="../assets/css/students_book.css">
 
 </head>
 
@@ -55,25 +54,15 @@ $result = mysqli_query($conn, $query);
 
     <nav>
 
-        <a href="dashboard.php">
-            Dashboard
-        </a>
+        <a href="dashboard.php"> Dashboard </a>
 
-        <a href="books.php" class="active">
-            Books
-        </a>
+        <a href="books.php" class="active"> Books </a>
 
-        <a href="issued_books.php">
-            My Issued Books
-        </a>
+        <a href="issued_book.php"> My Issued Books </a>
 
-        <a href="profile.php">
-            My Profile
-        </a>
+        <a href="profile.php"> My Profile </a>
 
-        <a href="../auth/logout.php" class="logout">
-            Logout
-        </a>
+        <a href="../auth/logout.php" class="logout"> Logout </a>
 
     </nav>
 
@@ -88,9 +77,7 @@ $result = mysqli_query($conn, $query);
 
             <h1>Library Books</h1>
 
-            <p>
-                Browse books available in the library
-            </p>
+            <p> Browse books available in the library </p>
 
         </div>
 
@@ -102,15 +89,11 @@ $result = mysqli_query($conn, $query);
         <form method="GET">
 
             <input
-                type="text"
-                name="search"
-                placeholder="Search book, author or category..."
+                type="text" name="search" placeholder="Search book, author or category..."
                 value="<?php echo htmlspecialchars($search); ?>"
             >
 
-            <button type="submit">
-                Search
-            </button>
+            <button type="submit"> Search </button>
 
         </form>
 
@@ -129,9 +112,7 @@ $result = mysqli_query($conn, $query);
 
         <div class="book-card">
 
-            <div class="book-icon">
-                📚
-            </div>
+            <div class="book-icon"> 📚 </div>
 
             <div class="book-details">
 
