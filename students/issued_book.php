@@ -57,19 +57,19 @@ $result = mysqli_query($conn, $query);
     <nav>
 
         <a href="dashboard.php">
-            Dashboard
+            🏠Dashboard
         </a>
 
         <a href="books.php">
-            Books
+            📚Books
         </a>
 
         <a href="issued_books.php" class="active">
-            My Issued Books
+            📗My Issued Books
         </a>
 
         <a href="profile.php">
-            My Profile
+            👥My Profile
         </a>
 
         <a href="../auth/logout.php" class="logout">

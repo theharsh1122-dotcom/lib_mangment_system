@@ -56,19 +56,19 @@ if (!$student) {
     <nav>
 
         <a href="dashboard.php">
-            Dashboard
+           🏠 Dashboard
         </a>
 
         <a href="books.php">
-            Books
+            📚Books
         </a>
 
         <a href="issued_books.php">
-            My Issued Books
+            📗My Issued Books
         </a>
 
         <a href="profile.php" class="active">
-            My Profile
+            👥My Profile
         </a>
 
         <a href="../auth/logout.php" class="logout">

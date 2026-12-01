@@ -50,7 +50,7 @@ body {
 }
 
 .hero {
-    background: linear-gradient(135deg, #241b4b, #5d45a5);
+    background: url(/assets/images/hcpg\ 2.jpg);
     min-height: 440px;
     display: flex;
     align-items: center;

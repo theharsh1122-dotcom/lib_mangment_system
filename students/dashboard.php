@@ -75,19 +75,19 @@ $available_books = mysqli_fetch_assoc($books_result)['total'];
     <nav>
 
         <a href="dashboard.php" class="active">
-            Dashboard
+           🏠Dashboard
         </a>
 
         <a href="students_book.php">
-            Books
+            📚Books
         </a>
 
         <a href="issued_book.php">
-            My Issued Books
+            📗My Issued Books
         </a>
 
         <a href="students_profile.php">
-            My Profile
+            👥My Profile
         </a>
 
         <a href="../auth/logout.php" class="logout">
